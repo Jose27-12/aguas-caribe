@@ -1,0 +1,16 @@
+.env
+__pycache__/
+.claude/
+.agents/
+*.pyc
+~$*
+articulo/Articulo_Cientifico_v*.docx
+evidencias/Captura de pantalla*.png
+
+# Solo se versiona el codigo fuente (Python/Streamlit) y el README
+datos/
+sql/
+articulo/
+evidencias/
+powerbi/
+.venv/
